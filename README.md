@@ -1,144 +1,91 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Pratheek H J | Artificial Intelligence, Software Engineering, and Product Development" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Pratheek H J — Engineering Lab" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3600&pause=1100&color=C8FF6B&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+%26+Machine+Learning;Software+Engineering+%7C+Algorithms+%7C+Product+Development;Technical+curiosity.+Engineering+discipline.+Practical+execution." alt="Technical focus" />
-
-<br/><br/>
-
-<a href="https://github.com/HJ-pratheek28?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-181C1A?style=flat-square&labelColor=181C1A&color=C8FF6B" alt="Explore repositories" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/HJ-pratheek28/Aurora----The-Private-search-X"><img src="https://img.shields.io/badge/FEATURED_PROJECT-AURORA-181C1A?style=flat-square&labelColor=181C1A&color=C8FF6B" alt="Aurora project" /></a>
+<a href="https://hj-pratheek28.github.io/HJ-pratheek28/"><img src="https://img.shields.io/badge/OPEN_ENGINEERING_LAB-INTERACTIVE_DASHBOARD-17191F?style=for-the-badge&labelColor=17191F&color=57D9E8" alt="Open interactive engineering lab" /></a>
+<a href="https://github.com/HJ-pratheek28?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-17191F?style=for-the-badge&labelColor=17191F&color=A78BFA" alt="Explore repositories" /></a>
 
 </div>
+
+# PRATHEEK H J
+### Engineering · Intelligence · Computation · Research
+
+I am a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **PES University, Bengaluru**. I enjoy working across the layers of computing: from algorithms and systems fundamentals to machine learning, developer tools, and useful software products.
+
+My approach is fundamentals-first: understand the model, implement the idea, measure its behavior, and communicate the trade-offs. This profile is a living record of that process—not a list of technologies I claim to have mastered.
+
+> **Current direction:** building stronger foundations in computer science, mathematics, AI/ML, and systems engineering through implementation-led projects.
 
 ---
 
-## Overview
+## THE ENGINEERING LAB
 
-I am **Pratheek H J**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at **PES University, Bengaluru**.
-
-My interests span **machine learning, software engineering, algorithms, and technology product development**. I focus on strengthening core computer science foundations and applying them through practical implementation.
-
-I value rigorous problem-solving, clear technical communication, maintainable code, and evidence-based evaluation. I aim to develop the engineering depth required to design reliable systems and build useful technology products.
-
-## Technical toolkit
-
-My toolkit is organized around the areas I want to build depth in: **AI/ML, software engineering, application development, and quantitative computing**. The categories distinguish foundational tools from technologies I am actively exploring.
+The companion dashboard turns public GitHub activity into a small engineering observability surface: repository metrics, language distribution, contribution history, project signals, and a technology map.
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>01 · Programming</h3>
-      <img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark" alt="Python, C++, and C" />
-      <br/><sub>Programming fundamentals, algorithms, and problem-solving</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>02 · Data & Machine Learning</h3>
-      <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch&theme=dark" alt="NumPy, pandas, scikit-learn, and PyTorch" />
-      <br/><sub>Data analysis, classical ML, and deep learning</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>03 · AI Engineering</h3>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,docker&theme=dark" alt="Python, FastAPI, and Docker" />
-      <br/><sub>Model serving, APIs, LLM applications, and deployment</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>04 · Apps & Backend</h3>
-      <img src="https://skillicons.dev/icons?i=flutter,firebase,postgres,sqlite&theme=dark" alt="Flutter, Firebase, PostgreSQL, and SQLite" />
-      <br/><sub>Cross-platform apps, persistence, and backend services</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>05 · Developer Infrastructure</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Git, GitHub, Linux, and VS Code" />
-      <br/><sub>Version control, development environments, and collaboration</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>06 · Research & Experimentation</h3>
-      <img src="https://skillicons.dev/icons?i=jupyter,anaconda,matplotlib&theme=dark" alt="Jupyter, Anaconda, and Matplotlib" />
-      <br/><sub>Notebooks, numerical experiments, and visualization</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://hj-pratheek28.github.io/HJ-pratheek28/">
+  <img src="./assets/engineering-lab-preview.svg" width="100%" alt="Engineering Lab dashboard preview" />
+</a>
+
+**[Launch the interactive Engineering Lab →](https://hj-pratheek28.github.io/HJ-pratheek28/)**
 
 </div>
 
-### Foundations I am developing
+## DOMAINS
 
-- **Computer science:** data structures and algorithms, operating systems, computer networks, databases, and software design.
-- **Mathematics for ML and quantitative research:** linear algebra, calculus, probability, statistics, optimization, and time-series analysis.
-- **Modern AI systems:** PyTorch, transformer architectures, embeddings, retrieval-augmented generation (RAG), model evaluation, and inference.
-- **Production engineering:** SQL, API design, testing, Docker, CI/CD, cloud fundamentals, observability, and deployment.
-- **Quantitative computing:** statistical research, data pipelines, backtesting methodology, and performance-aware C++.
+| Domain | Current focus |
+|---|---|
+| **AI & machine learning** | Python, numerical computing, model fundamentals, evaluation, deep learning |
+| **Algorithms & mathematics** | Data structures, problem solving, linear algebra, calculus, probability, optimization |
+| **Systems engineering** | C/C++, operating systems, computer networks, reliable communication |
+| **Software engineering** | APIs, databases, testing, version control, maintainable architecture |
+| **Research & experimentation** | Reproducible experiments, visualization, benchmarking, technical writing |
 
-<sub>These are areas of focus, not a claim of production-level proficiency in every technology. I will add tools to the established stack as I gain meaningful hands-on experience.</sub>
+## SELECTED WORK
 
-## Technical interests
+### REPLAY — systems / developer tooling
+An ambitious project direction exploring how complex technical behavior can be captured, replayed, inspected, and analyzed. The specification and implementation status will be documented as the project evolves.
 
-<details>
-<summary><strong>Artificial intelligence and machine learning</strong></summary>
+### NEXUS-RDT — reliable data transfer
+Reliable file transfer over UDP with sequencing, acknowledgements, retransmission, integrity checks, and network-path adaptation.  
+[Explore repositories](https://github.com/HJ-pratheek28?tab=repositories)
 
-Exploring machine learning fundamentals, intelligent systems, and practical AI applications, with an emphasis on understanding methods rather than treating models as black boxes.
-</details>
+### AURORA — private search
+A privacy-oriented search project.  
+[Open repository](https://github.com/HJ-pratheek28/Aurora----The-Private-search-X)
 
-<details>
-<summary><strong>Computer science and software engineering</strong></summary>
+Projects are presented with their actual maturity and evidence. Planned work is labelled as planned; implementation and benchmark claims will be added only when verified.
 
-Developing problem-solving skills through algorithms and core computing concepts; writing software with attention to correctness, readability, and maintainability.
-</details>
-
-<details>
-<summary><strong>Product and systems thinking</strong></summary>
-
-Interested in privacy-conscious software, developer tools, and AI-enabled applications—especially where a clear user need meets sound technical execution.
-</details>
-
-## Engineering approach
+## TECHNOLOGY MAP
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>01 · Fundamentals</strong><br/>Understand the underlying concepts before choosing abstractions or frameworks.</td>
-    <td width="50%" valign="top"><strong>02 · Clarity</strong><br/>Prefer readable implementations, explicit trade-offs, and useful documentation.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>03 · Verification</strong><br/>Use tests, experiments, and reproducible evidence where appropriate.</td>
-    <td width="50%" valign="top"><strong>04 · Iteration</strong><br/>Refine solutions through feedback, evaluation, and deliberate improvement.</td>
-  </tr>
-</table>
-
-</div>
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=HJ-pratheek28&show_icons=true&hide_border=true&bg_color=0A0D0C&title_color=C8FF6B&text_color=E6EAE5&icon_color=C8FF6B&rank_icon=github" height="165" alt="GitHub contribution and repository statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HJ-pratheek28&layout=compact&hide_border=true&bg_color=0A0D0C&title_color=C8FF6B&text_color=E6EAE5" height="165" alt="Most-used languages in public repositories" />
-
+<img src="https://skillicons.dev/icons?i=python,cpp,c,git,github,linux,vscode&theme=dark" alt="Programming and developer tools" />
 <br/>
-
-<img src="https://raw.githubusercontent.com/HJ-pratheek28/HJ-pratheek28/output/github-snake-dark.svg" alt="Contribution graph animation" width="100%" />
-
-</div>
-
-<div align="center">
-
-**Artificial intelligence · Software engineering · Thoughtful product development**
-
-[Explore all repositories](https://github.com/HJ-pratheek28?tab=repositories)
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,jupyter,matplotlib&theme=dark" alt="Data science and machine learning tools" />
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,docker,postgres,sqlite,flutter,firebase&theme=dark" alt="Backend and application technologies" />
 
 </div>
+
+<sub>Icons represent tools in my learning and project environment; they are not proficiency certifications.</sub>
+
+## ENGINEERING PRINCIPLES
+
+- **Understand before abstracting.** Learn the underlying mechanism before relying on a framework.
+- **Measure before claiming.** Prefer reproducible tests and benchmarks over unsupported performance claims.
+- **Build in public.** Keep code, decisions, limitations, and progress inspectable.
+- **Optimize for clarity.** Maintainable systems are easier to verify, extend, and trust.
 
 ---
 
-<sub>This profile reflects an ongoing engineering journey. Project maturity, implementation status, and results are documented at the repository level.</sub>
+<div align="center">
+
+**Curiosity → Models → Experiments → Reliable systems**
+
+[GitHub](https://github.com/HJ-pratheek28) · [Repositories](https://github.com/HJ-pratheek28?tab=repositories) · [Engineering Lab](https://hj-pratheek28.github.io/HJ-pratheek28/)
+
+<sub>Dashboard metrics are refreshed by GitHub Actions. Data reflects public GitHub activity and the permissions of the workflow token.</sub>
+
+</div>
