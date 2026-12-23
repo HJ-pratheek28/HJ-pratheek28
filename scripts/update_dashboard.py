@@ -43,6 +43,16 @@ def main():
             events.append({"label":e.get("type","Event").replace("Event",""),"repo":e.get("repo",{}).get("name",OWNER),"created_at":e.get("created_at")})
     except Exception as exc:
         print("events unavailable:", exc)
+    # Public event feeds can be empty or rate-limited. Use real repository
+    # push timestamps as a transparent activity fallback, never fabricated events.
+    if not events:
+        for r in compact[:8]:
+            if r.get("pushed_at"):
+                events.append({
+                    "label":"Repository updated",
+                    "repo":r["name"],
+                    "created_at":r["pushed_at"]
+                })
     days, contributions = [], 0
     query = """query($login:String!, $from:DateTime!, $to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
     now = datetime.now(timezone.utc)
