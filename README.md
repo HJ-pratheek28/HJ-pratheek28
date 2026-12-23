@@ -28,7 +28,8 @@ The companion dashboard turns public GitHub activity into a small engineering ob
   <img src="./assets/engineering-lab-preview.svg" width="100%" alt="Engineering Lab dashboard preview" />
 </a>
 
-**[Launch the interactive Engineering Lab →](https://hj-pratheek28.github.io/HJ-pratheek28/)**
+**[Launch the interactive Engineering Lab →](https://hj-pratheek28.github.io/HJ-pratheek28/)**  
+*GitHub Pages must be enabled once under Repository Settings → Pages → Build and deployment → GitHub Actions.*
 
 </div>
 
@@ -49,7 +50,7 @@ An ambitious project direction exploring how complex technical behavior can be c
 
 ### NEXUS-RDT — reliable data transfer
 Reliable file transfer over UDP with sequencing, acknowledgements, retransmission, integrity checks, and network-path adaptation.  
-[Explore repositories](https://github.com/HJ-pratheek28?tab=repositories)
+[Open repository](https://github.com/HJ-pratheek28/Reliable-UDP)
 
 ### AURORA — private search
 A privacy-oriented search project.  
