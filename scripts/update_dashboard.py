@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a truthful public GitHub dashboard snapshot using the workflow token."""
 import json, os, urllib.request, urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 OWNER = os.environ.get("GITHUB_OWNER", "HJ-pratheek28")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
@@ -15,8 +15,8 @@ def request(url, payload=None):
     with urllib.request.urlopen(req, timeout=30) as response:
         return json.loads(response.read().decode())
 
-def graphql(query):
-    return request("https://api.github.com/graphql", {"query":query})
+def graphql(query, variables):
+    return request("https://api.github.com/graphql", {"query":query, "variables":variables})
 
 def main():
     repos = request(f"{API}/users/{OWNER}/repos?per_page=100&sort=updated&type=owner")
@@ -44,13 +44,12 @@ def main():
     except Exception as exc:
         print("events unavailable:", exc)
     days, contributions = [], 0
-    query = """query($login:String!){user(login:$login){contributionsCollection(from:FROM,to:TO){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
+    query = """query($login:String!, $from:DateTime!, $to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
     now = datetime.now(timezone.utc)
-    from_date = now.replace(year=now.year-1).date().isoformat()
-    to_date = now.date().isoformat()
-    query = query.replace("FROM", from_date).replace("TO", to_date)
+    from_date = (now - timedelta(days=365)).isoformat()
+    to_date = now.isoformat()
     try:
-        result = graphql(query)
+        result = graphql(query, {"login": OWNER, "from": from_date, "to": to_date})
         calendar = result.get("data",{}).get("user",{}).get("contributionsCollection",{}).get("contributionCalendar",{})
         contributions = calendar.get("totalContributions",0)
         for week in calendar.get("weeks",[]):
