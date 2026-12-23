@@ -12,7 +12,7 @@ missing = [p for p in required if not (ROOT / p).is_file()]
 if missing:
     raise SystemExit("Missing required files: " + ", ".join(missing))
 html = (ROOT / "index.html").read_text(encoding="utf-8")
-for asset in re.findall(r'(?:src|href)="(\\./[^"]+)"', html):
+for asset in re.findall(r'(?:src|href)="(\./[^"]+)"', html):
     if not (ROOT / asset.removeprefix("./")).is_file():
         raise SystemExit(f"Broken local asset reference: {asset}")
 data = json.loads((ROOT / "data/dashboard.json").read_text(encoding="utf-8"))
